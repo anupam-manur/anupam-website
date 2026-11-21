@@ -10,7 +10,15 @@
 <atom:link href="https://anupammanur.com/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>Essays on public policy, technology, and geopolitics</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Sun, 08 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 19 Nov 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>The High Cost of Milk Politics in Karnataka</title>
+  <link>https://anupammanur.com/</link>
+  <description>Takshashila Institution</description>
+  <category>Public Policy</category>
+  <guid>https://anupammanur.com/</guid>
+  <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Will widespread adoption of EVs hurt state finances?</title>
   <link>https://anupammanur.com/</link>
@@ -162,14 +170,6 @@
   <category>Public Policy</category>
   <guid>https://anupammanur.com/</guid>
   <pubDate>Mon, 06 Jul 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Operation Trialblazer - the name takes all the glory</title>
-  <link>https://anupammanur.com/</link>
-  <description>Takshashila Institution</description>
-  <category>Public Policy</category>
-  <guid>https://anupammanur.com/</guid>
-  <pubDate>Thu, 02 Jul 2026 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

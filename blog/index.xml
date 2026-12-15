@@ -10,7 +10,15 @@
 <atom:link href="https://anupammanur.com/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>Essays on public policy, technology, and geopolitics</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Fri, 27 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>India’s Commitment Crisis in a Scotch Bottle</title>
+  <link>https://anupammanur.com/</link>
+  <description>Takshashila Institution</description>
+  <category>Public Policy</category>
+  <guid>https://anupammanur.com/</guid>
+  <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Yet Another Round of Tariffs</title>
   <link>https://anupammanur.com/</link>
@@ -162,14 +170,6 @@
   <category>Public Policy</category>
   <guid>https://anupammanur.com/</guid>
   <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Unlocking India’s night shift remains a relatively cheap growth reform</title>
-  <link>https://anupammanur.com/</link>
-  <description>Takshashila Institution</description>
-  <category>Economic Policy</category>
-  <guid>https://anupammanur.com/</guid>
-  <pubDate>Wed, 15 Jul 2026 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

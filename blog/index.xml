@@ -10,7 +10,23 @@
 <atom:link href="https://anupammanur.com/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>Essays on public policy, technology, and geopolitics</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>How Government Controls Created India’s Sugar Shortage</title>
+  <link>https://anupammanur.com/</link>
+  <description>Takshashila Institution</description>
+  <category>Public Policy</category>
+  <guid>https://anupammanur.com/</guid>
+  <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Ensuring quality or giving a license to exist?</title>
+  <link>https://anupammanur.com/</link>
+  <description>Takshashila Institution</description>
+  <category>Public Policy</category>
+  <guid>https://anupammanur.com/</guid>
+  <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>India’s Commitment Crisis in a Scotch Bottle</title>
   <link>https://anupammanur.com/</link>
@@ -154,22 +170,6 @@
   <category>Public Policy</category>
   <guid>https://anupammanur.com/</guid>
   <pubDate>Thu, 23 Jul 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>IndiGo increases market share, worsening concentration</title>
-  <link>https://anupammanur.com/</link>
-  <description>Takshashila Institution</description>
-  <category>Economic Policy</category>
-  <guid>https://anupammanur.com/</guid>
-  <pubDate>Wed, 22 Jul 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>The Effects of a Sudden Stop in Low-Skilled Immigration</title>
-  <link>https://anupammanur.com/</link>
-  <description>Takshashila Institution</description>
-  <category>Public Policy</category>
-  <guid>https://anupammanur.com/</guid>
-  <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
